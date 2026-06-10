@@ -15,722 +15,938 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:group-A-1@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260611184500
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260612T004500
 DURATION:PT2H
-SUMMARY:Canada vs Mexico
-DESCRIPTION:Group A match: Canada vs Mexico at Estadio Azteca, Mexico City, Mexico.
-LOCATION:Estadio Azteca, Mexico City, Mexico
+SUMMARY:Mexico vs South Africa
+DESCRIPTION:Group A match: Mexico vs South Africa at Estadio Azteca\, Mexico City.
+LOCATION:Estadio Azteca\, Mexico City
 END:VEVENT
 BEGIN:VEVENT
 UID:group-A-2@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260611214500
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260612T074500
 DURATION:PT2H
-SUMMARY:Canada vs USA
-DESCRIPTION:Group A match: Canada vs USA at Estadio BBVA, Monterrey, Mexico.
-LOCATION:Estadio BBVA, Monterrey, Mexico
-END:VEVENT
-BEGIN:VEVENT
-UID:group-A-3@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260612004500
-DURATION:PT2H
-SUMMARY:Mexico vs USA
-DESCRIPTION:Group A match: Mexico vs USA at Estadio Akron, Guadalajara, Mexico.
-LOCATION:Estadio Akron, Guadalajara, Mexico
-END:VEVENT
-BEGIN:VEVENT
-UID:group-B-1@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260612034500
-DURATION:PT2H
-SUMMARY:Argentina vs Brazil
-DESCRIPTION:Group B match: Argentina vs Brazil at MetLife Stadium, New York/New Jersey, USA.
-LOCATION:MetLife Stadium, New York/New Jersey, USA
-END:VEVENT
-BEGIN:VEVENT
-UID:group-B-2@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260612184500
-DURATION:PT2H
-SUMMARY:Argentina vs Uruguay
-DESCRIPTION:Group B match: Argentina vs Uruguay at Gillette Stadium, Boston, USA.
-LOCATION:Gillette Stadium, Boston, USA
+SUMMARY:South Korea vs Czech Republic
+DESCRIPTION:Group A match: South Korea vs Czech Republic at Estadio Akron\, Guadalajara.
+LOCATION:Estadio Akron\, Guadalajara
 END:VEVENT
 BEGIN:VEVENT
 UID:group-B-3@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260612214500
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260613T004500
 DURATION:PT2H
-SUMMARY:Brazil vs Uruguay
-DESCRIPTION:Group B match: Brazil vs Uruguay at Lincoln Financial Field, Philadelphia, USA.
-LOCATION:Lincoln Financial Field, Philadelphia, USA
+SUMMARY:Canada vs Bosnia and Herzegovina
+DESCRIPTION:Group B match: Canada vs Bosnia and Herzegovina at BMO Field\, Toronto.
+LOCATION:BMO Field\, Toronto
 END:VEVENT
 BEGIN:VEVENT
-UID:group-C-1@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260613004500
+UID:group-D-4@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260613T064500
 DURATION:PT2H
-SUMMARY:England vs France
-DESCRIPTION:Group C match: England vs France at Hard Rock Stadium, Miami, USA.
-LOCATION:Hard Rock Stadium, Miami, USA
+SUMMARY:United States vs Paraguay
+DESCRIPTION:Group D match: United States vs Paraguay at SoFi Stadium\, Los Angeles.
+LOCATION:SoFi Stadium\, Los Angeles
 END:VEVENT
 BEGIN:VEVENT
-UID:group-C-2@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260613034500
+UID:group-C-5@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260614T064500
 DURATION:PT2H
-SUMMARY:England vs Germany
-DESCRIPTION:Group C match: England vs Germany at Mercedes-Benz Stadium, Atlanta, USA.
-LOCATION:Mercedes-Benz Stadium, Atlanta, USA
+SUMMARY:Haiti vs Scotland
+DESCRIPTION:Group C match: Haiti vs Scotland at Gillette Stadium\, Boston.
+LOCATION:Gillette Stadium\, Boston
 END:VEVENT
 BEGIN:VEVENT
-UID:group-C-3@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260613184500
+UID:group-D-6@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260614T094500
 DURATION:PT2H
-SUMMARY:France vs Germany
-DESCRIPTION:Group C match: France vs Germany at AT&T Stadium, Dallas, USA.
-LOCATION:AT&T Stadium, Dallas, USA
+SUMMARY:Australia vs Turkey
+DESCRIPTION:Group D match: Australia vs Turkey at BC Place\, Vancouver.
+LOCATION:BC Place\, Vancouver
 END:VEVENT
 BEGIN:VEVENT
-UID:group-D-1@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260613214500
+UID:group-C-7@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260614T034500
 DURATION:PT2H
-SUMMARY:Spain vs Portugal
-DESCRIPTION:Group D match: Spain vs Portugal at NRG Stadium, Houston, USA.
-LOCATION:NRG Stadium, Houston, USA
+SUMMARY:Brazil vs Morocco
+DESCRIPTION:Group C match: Brazil vs Morocco at MetLife Stadium\, New York / New Jersey.
+LOCATION:MetLife Stadium\, New York / New Jersey
 END:VEVENT
 BEGIN:VEVENT
-UID:group-D-2@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260614004500
+UID:group-B-8@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260614T004500
 DURATION:PT2H
-SUMMARY:Spain vs Netherlands
-DESCRIPTION:Group D match: Spain vs Netherlands at Children's Mercy Park, Kansas City, USA.
-LOCATION:Children's Mercy Park, Kansas City, USA
+SUMMARY:Qatar vs Switzerland
+DESCRIPTION:Group B match: Qatar vs Switzerland at Levi's Stadium\, San Francisco Bay Area.
+LOCATION:Levi's Stadium\, San Francisco Bay Area
 END:VEVENT
 BEGIN:VEVENT
-UID:group-D-3@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260614034500
+UID:group-E-9@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260615T044500
 DURATION:PT2H
-SUMMARY:Portugal vs Netherlands
-DESCRIPTION:Group D match: Portugal vs Netherlands at SoFi Stadium, Los Angeles, USA.
-LOCATION:SoFi Stadium, Los Angeles, USA
+SUMMARY:Ivory Coast vs Ecuador
+DESCRIPTION:Group E match: Ivory Coast vs Ecuador at Lincoln Financial Field\, Philadelphia.
+LOCATION:Lincoln Financial Field\, Philadelphia
 END:VEVENT
 BEGIN:VEVENT
-UID:group-E-1@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260614184500
+UID:group-E-10@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260614T224500
 DURATION:PT2H
-SUMMARY:Belgium vs Croatia
-DESCRIPTION:Group E match: Belgium vs Croatia at Levi's Stadium, San Francisco, USA.
-LOCATION:Levi's Stadium, San Francisco, USA
+SUMMARY:Germany vs Curacao
+DESCRIPTION:Group E match: Germany vs Curacao at NRG Stadium\, Houston.
+LOCATION:NRG Stadium\, Houston
 END:VEVENT
 BEGIN:VEVENT
-UID:group-E-2@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260614214500
+UID:group-F-11@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260615T014500
 DURATION:PT2H
-SUMMARY:Belgium vs Denmark
-DESCRIPTION:Group E match: Belgium vs Denmark at Lumen Field, Seattle, USA.
-LOCATION:Lumen Field, Seattle, USA
+SUMMARY:Netherlands vs Japan
+DESCRIPTION:Group F match: Netherlands vs Japan at AT&T Stadium\, Dallas.
+LOCATION:AT&T Stadium\, Dallas
 END:VEVENT
 BEGIN:VEVENT
-UID:group-E-3@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260615004500
+UID:group-F-12@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260615T074500
 DURATION:PT2H
-SUMMARY:Croatia vs Denmark
-DESCRIPTION:Group E match: Croatia vs Denmark at BMO Field, Toronto, Canada.
-LOCATION:BMO Field, Toronto, Canada
+SUMMARY:Sweden vs Tunisia
+DESCRIPTION:Group F match: Sweden vs Tunisia at Estadio BBVA\, Monterrey.
+LOCATION:Estadio BBVA\, Monterrey
 END:VEVENT
 BEGIN:VEVENT
-UID:group-F-1@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260615034500
+UID:group-H-13@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260616T034500
 DURATION:PT2H
-SUMMARY:Italy vs Switzerland
-DESCRIPTION:Group F match: Italy vs Switzerland at BC Place, Vancouver, Canada.
-LOCATION:BC Place, Vancouver, Canada
+SUMMARY:Saudi Arabia vs Uruguay
+DESCRIPTION:Group H match: Saudi Arabia vs Uruguay at Hard Rock Stadium\, Miami.
+LOCATION:Hard Rock Stadium\, Miami
 END:VEVENT
 BEGIN:VEVENT
-UID:group-F-2@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260615184500
+UID:group-H-14@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260615T214500
 DURATION:PT2H
-SUMMARY:Italy vs Austria
-DESCRIPTION:Group F match: Italy vs Austria at Estadio Azteca, Mexico City, Mexico.
-LOCATION:Estadio Azteca, Mexico City, Mexico
+SUMMARY:Spain vs Cape Verde
+DESCRIPTION:Group H match: Spain vs Cape Verde at Mercedes-Benz Stadium\, Atlanta.
+LOCATION:Mercedes-Benz Stadium\, Atlanta
 END:VEVENT
 BEGIN:VEVENT
-UID:group-F-3@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260615214500
+UID:group-G-15@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260616T064500
 DURATION:PT2H
-SUMMARY:Switzerland vs Austria
-DESCRIPTION:Group F match: Switzerland vs Austria at Estadio BBVA, Monterrey, Mexico.
-LOCATION:Estadio BBVA, Monterrey, Mexico
+SUMMARY:Iran vs New Zealand
+DESCRIPTION:Group G match: Iran vs New Zealand at SoFi Stadium\, Los Angeles.
+LOCATION:SoFi Stadium\, Los Angeles
 END:VEVENT
 BEGIN:VEVENT
-UID:group-G-1@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260616004500
+UID:group-G-16@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260616T004500
 DURATION:PT2H
-SUMMARY:Senegal vs Nigeria
-DESCRIPTION:Group G match: Senegal vs Nigeria at Estadio Akron, Guadalajara, Mexico.
-LOCATION:Estadio Akron, Guadalajara, Mexico
+SUMMARY:Belgium vs Egypt
+DESCRIPTION:Group G match: Belgium vs Egypt at Lumen Field\, Seattle.
+LOCATION:Lumen Field\, Seattle
 END:VEVENT
 BEGIN:VEVENT
-UID:group-G-2@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260616034500
+UID:group-I-17@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260617T004500
 DURATION:PT2H
-SUMMARY:Senegal vs Ghana
-DESCRIPTION:Group G match: Senegal vs Ghana at MetLife Stadium, New York/New Jersey, USA.
-LOCATION:MetLife Stadium, New York/New Jersey, USA
+SUMMARY:France vs Senegal
+DESCRIPTION:Group I match: France vs Senegal at MetLife Stadium\, New York / New Jersey.
+LOCATION:MetLife Stadium\, New York / New Jersey
 END:VEVENT
 BEGIN:VEVENT
-UID:group-G-3@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260616184500
+UID:group-I-18@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260617T034500
 DURATION:PT2H
-SUMMARY:Nigeria vs Ghana
-DESCRIPTION:Group G match: Nigeria vs Ghana at Gillette Stadium, Boston, USA.
-LOCATION:Gillette Stadium, Boston, USA
+SUMMARY:Iraq vs Norway
+DESCRIPTION:Group I match: Iraq vs Norway at Gillette Stadium\, Boston.
+LOCATION:Gillette Stadium\, Boston
 END:VEVENT
 BEGIN:VEVENT
-UID:group-H-1@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260616214500
+UID:group-J-19@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260617T064500
 DURATION:PT2H
-SUMMARY:Japan vs South Korea
-DESCRIPTION:Group H match: Japan vs South Korea at Lincoln Financial Field, Philadelphia, USA.
-LOCATION:Lincoln Financial Field, Philadelphia, USA
+SUMMARY:Argentina vs Algeria
+DESCRIPTION:Group J match: Argentina vs Algeria at Arrowhead Stadium\, Kansas City.
+LOCATION:Arrowhead Stadium\, Kansas City
 END:VEVENT
 BEGIN:VEVENT
-UID:group-H-2@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260617004500
+UID:group-J-20@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260617T094500
 DURATION:PT2H
-SUMMARY:Japan vs Australia
-DESCRIPTION:Group H match: Japan vs Australia at Hard Rock Stadium, Miami, USA.
-LOCATION:Hard Rock Stadium, Miami, USA
+SUMMARY:Austria vs Jordan
+DESCRIPTION:Group J match: Austria vs Jordan at Levi's Stadium\, San Francisco Bay Area.
+LOCATION:Levi's Stadium\, San Francisco Bay Area
 END:VEVENT
 BEGIN:VEVENT
-UID:group-H-3@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260617034500
+UID:group-L-21@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260618T044500
 DURATION:PT2H
-SUMMARY:South Korea vs Australia
-DESCRIPTION:Group H match: South Korea vs Australia at Mercedes-Benz Stadium, Atlanta, USA.
-LOCATION:Mercedes-Benz Stadium, Atlanta, USA
+SUMMARY:Ghana vs Panama
+DESCRIPTION:Group L match: Ghana vs Panama at BMO Field\, Toronto.
+LOCATION:BMO Field\, Toronto
 END:VEVENT
 BEGIN:VEVENT
-UID:group-I-1@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260617184500
+UID:group-L-22@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260618T014500
 DURATION:PT2H
-SUMMARY:Morocco vs Tunisia
-DESCRIPTION:Group I match: Morocco vs Tunisia at AT&T Stadium, Dallas, USA.
-LOCATION:AT&T Stadium, Dallas, USA
+SUMMARY:England vs Croatia
+DESCRIPTION:Group L match: England vs Croatia at AT&T Stadium\, Dallas.
+LOCATION:AT&T Stadium\, Dallas
 END:VEVENT
 BEGIN:VEVENT
-UID:group-I-2@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260617214500
+UID:group-K-23@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260617T224500
 DURATION:PT2H
-SUMMARY:Morocco vs Egypt
-DESCRIPTION:Group I match: Morocco vs Egypt at NRG Stadium, Houston, USA.
-LOCATION:NRG Stadium, Houston, USA
+SUMMARY:Portugal vs DR Congo
+DESCRIPTION:Group K match: Portugal vs DR Congo at NRG Stadium\, Houston.
+LOCATION:NRG Stadium\, Houston
 END:VEVENT
 BEGIN:VEVENT
-UID:group-I-3@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260618004500
+UID:group-K-24@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260618T074500
 DURATION:PT2H
-SUMMARY:Tunisia vs Egypt
-DESCRIPTION:Group I match: Tunisia vs Egypt at Children's Mercy Park, Kansas City, USA.
-LOCATION:Children's Mercy Park, Kansas City, USA
+SUMMARY:Uzbekistan vs Colombia
+DESCRIPTION:Group K match: Uzbekistan vs Colombia at Estadio Azteca\, Mexico City.
+LOCATION:Estadio Azteca\, Mexico City
 END:VEVENT
 BEGIN:VEVENT
-UID:group-J-1@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260618034500
+UID:group-A-25@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260618T214500
 DURATION:PT2H
-SUMMARY:Saudi Arabia vs Iran
-DESCRIPTION:Group J match: Saudi Arabia vs Iran at SoFi Stadium, Los Angeles, USA.
-LOCATION:SoFi Stadium, Los Angeles, USA
+SUMMARY:Czech Republic vs South Africa
+DESCRIPTION:Group A match: Czech Republic vs South Africa at Mercedes-Benz Stadium\, Atlanta.
+LOCATION:Mercedes-Benz Stadium\, Atlanta
 END:VEVENT
 BEGIN:VEVENT
-UID:group-J-2@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260618184500
+UID:group-B-26@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260619T004500
 DURATION:PT2H
-SUMMARY:Saudi Arabia vs Qatar
-DESCRIPTION:Group J match: Saudi Arabia vs Qatar at Levi's Stadium, San Francisco, USA.
-LOCATION:Levi's Stadium, San Francisco, USA
+SUMMARY:Switzerland vs Bosnia and Herzegovina
+DESCRIPTION:Group B match: Switzerland vs Bosnia and Herzegovina at SoFi Stadium\, Los Angeles.
+LOCATION:SoFi Stadium\, Los Angeles
 END:VEVENT
 BEGIN:VEVENT
-UID:group-J-3@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260618214500
+UID:group-B-27@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260619T034500
 DURATION:PT2H
-SUMMARY:Iran vs Qatar
-DESCRIPTION:Group J match: Iran vs Qatar at Lumen Field, Seattle, USA.
-LOCATION:Lumen Field, Seattle, USA
+SUMMARY:Canada vs Qatar
+DESCRIPTION:Group B match: Canada vs Qatar at BC Place\, Vancouver.
+LOCATION:BC Place\, Vancouver
 END:VEVENT
 BEGIN:VEVENT
-UID:group-K-1@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260619004500
+UID:group-A-28@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260619T064500
 DURATION:PT2H
-SUMMARY:Colombia vs Peru
-DESCRIPTION:Group K match: Colombia vs Peru at BMO Field, Toronto, Canada.
-LOCATION:BMO Field, Toronto, Canada
+SUMMARY:Mexico vs South Korea
+DESCRIPTION:Group A match: Mexico vs South Korea at Estadio Akron\, Guadalajara.
+LOCATION:Estadio Akron\, Guadalajara
 END:VEVENT
 BEGIN:VEVENT
-UID:group-K-2@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260619034500
+UID:group-C-29@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260620T064500
 DURATION:PT2H
-SUMMARY:Colombia vs Chile
-DESCRIPTION:Group K match: Colombia vs Chile at BC Place, Vancouver, Canada.
-LOCATION:BC Place, Vancouver, Canada
+SUMMARY:Brazil vs Haiti
+DESCRIPTION:Group C match: Brazil vs Haiti at Lincoln Financial Field\, Philadelphia.
+LOCATION:Lincoln Financial Field\, Philadelphia
 END:VEVENT
 BEGIN:VEVENT
-UID:group-K-3@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260619184500
+UID:group-C-30@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260620T034500
 DURATION:PT2H
-SUMMARY:Peru vs Chile
-DESCRIPTION:Group K match: Peru vs Chile at Estadio Azteca, Mexico City, Mexico.
-LOCATION:Estadio Azteca, Mexico City, Mexico
+SUMMARY:Scotland vs Morocco
+DESCRIPTION:Group C match: Scotland vs Morocco at Gillette Stadium\, Boston.
+LOCATION:Gillette Stadium\, Boston
 END:VEVENT
 BEGIN:VEVENT
-UID:group-L-1@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260619214500
+UID:group-D-31@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260620T084500
 DURATION:PT2H
-SUMMARY:Ecuador vs Venezuela
-DESCRIPTION:Group L match: Ecuador vs Venezuela at Estadio BBVA, Monterrey, Mexico.
-LOCATION:Estadio BBVA, Monterrey, Mexico
+SUMMARY:Turkey vs Paraguay
+DESCRIPTION:Group D match: Turkey vs Paraguay at Levi's Stadium\, San Francisco Bay Area.
+LOCATION:Levi's Stadium\, San Francisco Bay Area
 END:VEVENT
 BEGIN:VEVENT
-UID:group-L-2@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260620004500
+UID:group-D-32@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260620T004500
 DURATION:PT2H
-SUMMARY:Ecuador vs Paraguay
-DESCRIPTION:Group L match: Ecuador vs Paraguay at Estadio Akron, Guadalajara, Mexico.
-LOCATION:Estadio Akron, Guadalajara, Mexico
+SUMMARY:United States vs Australia
+DESCRIPTION:Group D match: United States vs Australia at Lumen Field\, Seattle.
+LOCATION:Lumen Field\, Seattle
 END:VEVENT
 BEGIN:VEVENT
-UID:group-L-3@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260620034500
+UID:group-E-33@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260621T014500
 DURATION:PT2H
-SUMMARY:Venezuela vs Paraguay
-DESCRIPTION:Group L match: Venezuela vs Paraguay at MetLife Stadium, New York/New Jersey, USA.
-LOCATION:MetLife Stadium, New York/New Jersey, USA
+SUMMARY:Germany vs Ivory Coast
+DESCRIPTION:Group E match: Germany vs Ivory Coast at BMO Field\, Toronto.
+LOCATION:BMO Field\, Toronto
 END:VEVENT
 BEGIN:VEVENT
-UID:group-M-1@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260620184500
+UID:group-E-34@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260621T054500
 DURATION:PT2H
-SUMMARY:Sweden vs Norway
-DESCRIPTION:Group M match: Sweden vs Norway at Gillette Stadium, Boston, USA.
-LOCATION:Gillette Stadium, Boston, USA
+SUMMARY:Ecuador vs Curacao
+DESCRIPTION:Group E match: Ecuador vs Curacao at Arrowhead Stadium\, Kansas City.
+LOCATION:Arrowhead Stadium\, Kansas City
 END:VEVENT
 BEGIN:VEVENT
-UID:group-M-2@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260620214500
+UID:group-F-35@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260620T224500
 DURATION:PT2H
-SUMMARY:Sweden vs Poland
-DESCRIPTION:Group M match: Sweden vs Poland at Lincoln Financial Field, Philadelphia, USA.
-LOCATION:Lincoln Financial Field, Philadelphia, USA
+SUMMARY:Netherlands vs Sweden
+DESCRIPTION:Group F match: Netherlands vs Sweden at NRG Stadium\, Houston.
+LOCATION:NRG Stadium\, Houston
 END:VEVENT
 BEGIN:VEVENT
-UID:group-M-3@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260621004500
+UID:group-F-36@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260621T094500
 DURATION:PT2H
-SUMMARY:Norway vs Poland
-DESCRIPTION:Group M match: Norway vs Poland at Hard Rock Stadium, Miami, USA.
-LOCATION:Hard Rock Stadium, Miami, USA
+SUMMARY:Tunisia vs Japan
+DESCRIPTION:Group F match: Tunisia vs Japan at Estadio BBVA\, Monterrey.
+LOCATION:Estadio BBVA\, Monterrey
 END:VEVENT
 BEGIN:VEVENT
-UID:group-N-1@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260621034500
+UID:group-H-37@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260622T034500
 DURATION:PT2H
-SUMMARY:Czech Republic vs Serbia
-DESCRIPTION:Group N match: Czech Republic vs Serbia at Mercedes-Benz Stadium, Atlanta, USA.
-LOCATION:Mercedes-Benz Stadium, Atlanta, USA
+SUMMARY:Uruguay vs Cape Verde
+DESCRIPTION:Group H match: Uruguay vs Cape Verde at Hard Rock Stadium\, Miami.
+LOCATION:Hard Rock Stadium\, Miami
 END:VEVENT
 BEGIN:VEVENT
-UID:group-N-2@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260621184500
+UID:group-H-38@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260621T214500
 DURATION:PT2H
-SUMMARY:Czech Republic vs Turkey
-DESCRIPTION:Group N match: Czech Republic vs Turkey at AT&T Stadium, Dallas, USA.
-LOCATION:AT&T Stadium, Dallas, USA
+SUMMARY:Spain vs Saudi Arabia
+DESCRIPTION:Group H match: Spain vs Saudi Arabia at Mercedes-Benz Stadium\, Atlanta.
+LOCATION:Mercedes-Benz Stadium\, Atlanta
 END:VEVENT
 BEGIN:VEVENT
-UID:group-N-3@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260621214500
+UID:group-G-39@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260622T004500
 DURATION:PT2H
-SUMMARY:Serbia vs Turkey
-DESCRIPTION:Group N match: Serbia vs Turkey at NRG Stadium, Houston, USA.
-LOCATION:NRG Stadium, Houston, USA
+SUMMARY:Belgium vs Iran
+DESCRIPTION:Group G match: Belgium vs Iran at SoFi Stadium\, Los Angeles.
+LOCATION:SoFi Stadium\, Los Angeles
 END:VEVENT
 BEGIN:VEVENT
-UID:group-O-1@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260622004500
+UID:group-G-40@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260622T064500
 DURATION:PT2H
-SUMMARY:Cameroon vs Ivory Coast
-DESCRIPTION:Group O match: Cameroon vs Ivory Coast at Children's Mercy Park, Kansas City, USA.
-LOCATION:Children's Mercy Park, Kansas City, USA
+SUMMARY:New Zealand vs Egypt
+DESCRIPTION:Group G match: New Zealand vs Egypt at BC Place\, Vancouver.
+LOCATION:BC Place\, Vancouver
 END:VEVENT
 BEGIN:VEVENT
-UID:group-O-2@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260622034500
+UID:group-I-41@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260623T054500
 DURATION:PT2H
-SUMMARY:Cameroon vs Algeria
-DESCRIPTION:Group O match: Cameroon vs Algeria at SoFi Stadium, Los Angeles, USA.
-LOCATION:SoFi Stadium, Los Angeles, USA
+SUMMARY:Norway vs Senegal
+DESCRIPTION:Group I match: Norway vs Senegal at MetLife Stadium\, New York / New Jersey.
+LOCATION:MetLife Stadium\, New York / New Jersey
 END:VEVENT
 BEGIN:VEVENT
-UID:group-O-3@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260622184500
+UID:group-I-42@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260623T024500
 DURATION:PT2H
-SUMMARY:Ivory Coast vs Algeria
-DESCRIPTION:Group O match: Ivory Coast vs Algeria at Levi's Stadium, San Francisco, USA.
-LOCATION:Levi's Stadium, San Francisco, USA
+SUMMARY:France vs Iraq
+DESCRIPTION:Group I match: France vs Iraq at Lincoln Financial Field\, Philadelphia.
+LOCATION:Lincoln Financial Field\, Philadelphia
 END:VEVENT
 BEGIN:VEVENT
-UID:group-P-1@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260622214500
+UID:group-J-43@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260622T224500
 DURATION:PT2H
-SUMMARY:South Africa vs New Zealand
-DESCRIPTION:Group P match: South Africa vs New Zealand at Lumen Field, Seattle, USA.
-LOCATION:Lumen Field, Seattle, USA
+SUMMARY:Argentina vs Austria
+DESCRIPTION:Group J match: Argentina vs Austria at AT&T Stadium\, Dallas.
+LOCATION:AT&T Stadium\, Dallas
 END:VEVENT
 BEGIN:VEVENT
-UID:group-P-2@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260623004500
+UID:group-J-44@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260623T084500
 DURATION:PT2H
-SUMMARY:South Africa vs Jamaica
-DESCRIPTION:Group P match: South Africa vs Jamaica at BMO Field, Toronto, Canada.
-LOCATION:BMO Field, Toronto, Canada
+SUMMARY:Jordan vs Algeria
+DESCRIPTION:Group J match: Jordan vs Algeria at Levi's Stadium\, San Francisco Bay Area.
+LOCATION:Levi's Stadium\, San Francisco Bay Area
 END:VEVENT
 BEGIN:VEVENT
-UID:group-P-3@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260623034500
+UID:group-L-45@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260624T014500
 DURATION:PT2H
-SUMMARY:New Zealand vs Jamaica
-DESCRIPTION:Group P match: New Zealand vs Jamaica at BC Place, Vancouver, Canada.
-LOCATION:BC Place, Vancouver, Canada
+SUMMARY:England vs Ghana
+DESCRIPTION:Group L match: England vs Ghana at Gillette Stadium\, Boston.
+LOCATION:Gillette Stadium\, Boston
 END:VEVENT
 BEGIN:VEVENT
-UID:ro32-1@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260701184500
+UID:group-L-46@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260624T044500
 DURATION:PT2H
-SUMMARY:A1 vs B2
-DESCRIPTION:Round of 32 match: A1 vs B2 at Estadio Azteca, Mexico City, Mexico.
-LOCATION:Estadio Azteca, Mexico City, Mexico
+SUMMARY:Panama vs Croatia
+DESCRIPTION:Group L match: Panama vs Croatia at BMO Field\, Toronto.
+LOCATION:BMO Field\, Toronto
 END:VEVENT
 BEGIN:VEVENT
-UID:ro32-2@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260701214500
+UID:group-K-47@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260623T224500
 DURATION:PT2H
-SUMMARY:C1 vs D2
-DESCRIPTION:Round of 32 match: C1 vs D2 at Estadio BBVA, Monterrey, Mexico.
-LOCATION:Estadio BBVA, Monterrey, Mexico
+SUMMARY:Portugal vs Uzbekistan
+DESCRIPTION:Group K match: Portugal vs Uzbekistan at NRG Stadium\, Houston.
+LOCATION:NRG Stadium\, Houston
 END:VEVENT
 BEGIN:VEVENT
-UID:ro32-3@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260702004500
+UID:group-K-48@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260624T074500
 DURATION:PT2H
-SUMMARY:E1 vs F2
-DESCRIPTION:Round of 32 match: E1 vs F2 at Estadio Akron, Guadalajara, Mexico.
-LOCATION:Estadio Akron, Guadalajara, Mexico
+SUMMARY:Colombia vs DR Congo
+DESCRIPTION:Group K match: Colombia vs DR Congo at Estadio Akron\, Guadalajara.
+LOCATION:Estadio Akron\, Guadalajara
 END:VEVENT
 BEGIN:VEVENT
-UID:ro32-4@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260702034500
+UID:group-C-49@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260625T034500
 DURATION:PT2H
-SUMMARY:G1 vs H2
-DESCRIPTION:Round of 32 match: G1 vs H2 at MetLife Stadium, New York/New Jersey, USA.
-LOCATION:MetLife Stadium, New York/New Jersey, USA
+SUMMARY:Scotland vs Brazil
+DESCRIPTION:Group C match: Scotland vs Brazil at Hard Rock Stadium\, Miami.
+LOCATION:Hard Rock Stadium\, Miami
 END:VEVENT
 BEGIN:VEVENT
-UID:ro32-5@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260702184500
+UID:group-C-50@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260625T034500
 DURATION:PT2H
-SUMMARY:I1 vs J2
-DESCRIPTION:Round of 32 match: I1 vs J2 at Gillette Stadium, Boston, USA.
-LOCATION:Gillette Stadium, Boston, USA
+SUMMARY:Morocco vs Haiti
+DESCRIPTION:Group C match: Morocco vs Haiti at Mercedes-Benz Stadium\, Atlanta.
+LOCATION:Mercedes-Benz Stadium\, Atlanta
 END:VEVENT
 BEGIN:VEVENT
-UID:ro32-6@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260702214500
+UID:group-B-51@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260625T004500
 DURATION:PT2H
-SUMMARY:K1 vs L2
-DESCRIPTION:Round of 32 match: K1 vs L2 at Lincoln Financial Field, Philadelphia, USA.
-LOCATION:Lincoln Financial Field, Philadelphia, USA
+SUMMARY:Switzerland vs Canada
+DESCRIPTION:Group B match: Switzerland vs Canada at BC Place\, Vancouver.
+LOCATION:BC Place\, Vancouver
 END:VEVENT
 BEGIN:VEVENT
-UID:ro32-7@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260703004500
+UID:group-B-52@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260625T004500
 DURATION:PT2H
-SUMMARY:M1 vs N2
-DESCRIPTION:Round of 32 match: M1 vs N2 at Hard Rock Stadium, Miami, USA.
-LOCATION:Hard Rock Stadium, Miami, USA
+SUMMARY:Bosnia and Herzegovina vs Qatar
+DESCRIPTION:Group B match: Bosnia and Herzegovina vs Qatar at Lumen Field\, Seattle.
+LOCATION:Lumen Field\, Seattle
 END:VEVENT
 BEGIN:VEVENT
-UID:ro32-8@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260703034500
+UID:group-A-53@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260625T064500
 DURATION:PT2H
-SUMMARY:O1 vs P2
-DESCRIPTION:Round of 32 match: O1 vs P2 at Mercedes-Benz Stadium, Atlanta, USA.
-LOCATION:Mercedes-Benz Stadium, Atlanta, USA
+SUMMARY:Czech Republic vs Mexico
+DESCRIPTION:Group A match: Czech Republic vs Mexico at Estadio Azteca\, Mexico City.
+LOCATION:Estadio Azteca\, Mexico City
 END:VEVENT
 BEGIN:VEVENT
-UID:ro32-9@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260703184500
+UID:group-A-54@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260625T064500
 DURATION:PT2H
-SUMMARY:B1 vs A2
-DESCRIPTION:Round of 32 match: B1 vs A2 at AT&T Stadium, Dallas, USA.
-LOCATION:AT&T Stadium, Dallas, USA
+SUMMARY:South Africa vs South Korea
+DESCRIPTION:Group A match: South Africa vs South Korea at Estadio BBVA\, Monterrey.
+LOCATION:Estadio BBVA\, Monterrey
 END:VEVENT
 BEGIN:VEVENT
-UID:ro32-10@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260703214500
+UID:group-E-55@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260626T014500
 DURATION:PT2H
-SUMMARY:D1 vs C2
-DESCRIPTION:Round of 32 match: D1 vs C2 at NRG Stadium, Houston, USA.
-LOCATION:NRG Stadium, Houston, USA
+SUMMARY:Curacao vs Ivory Coast
+DESCRIPTION:Group E match: Curacao vs Ivory Coast at Lincoln Financial Field\, Philadelphia.
+LOCATION:Lincoln Financial Field\, Philadelphia
 END:VEVENT
 BEGIN:VEVENT
-UID:ro32-11@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260704004500
+UID:group-E-56@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260626T014500
 DURATION:PT2H
-SUMMARY:F1 vs E2
-DESCRIPTION:Round of 32 match: F1 vs E2 at Children's Mercy Park, Kansas City, USA.
-LOCATION:Children's Mercy Park, Kansas City, USA
+SUMMARY:Ecuador vs Germany
+DESCRIPTION:Group E match: Ecuador vs Germany at MetLife Stadium\, New York / New Jersey.
+LOCATION:MetLife Stadium\, New York / New Jersey
 END:VEVENT
 BEGIN:VEVENT
-UID:ro32-12@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260704034500
+UID:group-F-57@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260626T044500
 DURATION:PT2H
-SUMMARY:H1 vs G2
-DESCRIPTION:Round of 32 match: H1 vs G2 at SoFi Stadium, Los Angeles, USA.
-LOCATION:SoFi Stadium, Los Angeles, USA
+SUMMARY:Japan vs Sweden
+DESCRIPTION:Group F match: Japan vs Sweden at AT&T Stadium\, Dallas.
+LOCATION:AT&T Stadium\, Dallas
 END:VEVENT
 BEGIN:VEVENT
-UID:ro32-13@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260704184500
+UID:group-F-58@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260626T044500
 DURATION:PT2H
-SUMMARY:J1 vs I2
-DESCRIPTION:Round of 32 match: J1 vs I2 at Levi's Stadium, San Francisco, USA.
-LOCATION:Levi's Stadium, San Francisco, USA
+SUMMARY:Tunisia vs Netherlands
+DESCRIPTION:Group F match: Tunisia vs Netherlands at Arrowhead Stadium\, Kansas City.
+LOCATION:Arrowhead Stadium\, Kansas City
 END:VEVENT
 BEGIN:VEVENT
-UID:ro32-14@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260704214500
+UID:group-D-59@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260626T074500
 DURATION:PT2H
-SUMMARY:L1 vs K2
-DESCRIPTION:Round of 32 match: L1 vs K2 at Lumen Field, Seattle, USA.
-LOCATION:Lumen Field, Seattle, USA
+SUMMARY:Turkey vs United States
+DESCRIPTION:Group D match: Turkey vs United States at SoFi Stadium\, Los Angeles.
+LOCATION:SoFi Stadium\, Los Angeles
 END:VEVENT
 BEGIN:VEVENT
-UID:ro32-15@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260705004500
+UID:group-D-60@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260626T074500
 DURATION:PT2H
-SUMMARY:N1 vs M2
-DESCRIPTION:Round of 32 match: N1 vs M2 at BMO Field, Toronto, Canada.
-LOCATION:BMO Field, Toronto, Canada
+SUMMARY:Paraguay vs Australia
+DESCRIPTION:Group D match: Paraguay vs Australia at Levi's Stadium\, San Francisco Bay Area.
+LOCATION:Levi's Stadium\, San Francisco Bay Area
 END:VEVENT
 BEGIN:VEVENT
-UID:ro32-16@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260705034500
+UID:group-I-61@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260627T004500
 DURATION:PT2H
-SUMMARY:P1 vs O2
-DESCRIPTION:Round of 32 match: P1 vs O2 at BC Place, Vancouver, Canada.
-LOCATION:BC Place, Vancouver, Canada
+SUMMARY:Norway vs France
+DESCRIPTION:Group I match: Norway vs France at Gillette Stadium\, Boston.
+LOCATION:Gillette Stadium\, Boston
 END:VEVENT
 BEGIN:VEVENT
-UID:ro16-1@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260705184500
+UID:group-I-62@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260627T004500
 DURATION:PT2H
-SUMMARY:Winner R32 M1 vs Winner R32 M2
-DESCRIPTION:Round of 16 match: Winner R32 M1 vs Winner R32 M2 at Estadio Azteca, Mexico City, Mexico.
-LOCATION:Estadio Azteca, Mexico City, Mexico
+SUMMARY:Senegal vs Iraq
+DESCRIPTION:Group I match: Senegal vs Iraq at BMO Field\, Toronto.
+LOCATION:BMO Field\, Toronto
 END:VEVENT
 BEGIN:VEVENT
-UID:ro16-2@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260705214500
+UID:group-G-63@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260627T084500
 DURATION:PT2H
-SUMMARY:Winner R32 M3 vs Winner R32 M4
-DESCRIPTION:Round of 16 match: Winner R32 M3 vs Winner R32 M4 at Estadio BBVA, Monterrey, Mexico.
-LOCATION:Estadio BBVA, Monterrey, Mexico
+SUMMARY:Egypt vs Iran
+DESCRIPTION:Group G match: Egypt vs Iran at Lumen Field\, Seattle.
+LOCATION:Lumen Field\, Seattle
 END:VEVENT
 BEGIN:VEVENT
-UID:ro16-3@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260706004500
+UID:group-G-64@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260627T084500
 DURATION:PT2H
-SUMMARY:Winner R32 M5 vs Winner R32 M6
-DESCRIPTION:Round of 16 match: Winner R32 M5 vs Winner R32 M6 at Estadio Akron, Guadalajara, Mexico.
-LOCATION:Estadio Akron, Guadalajara, Mexico
+SUMMARY:New Zealand vs Belgium
+DESCRIPTION:Group G match: New Zealand vs Belgium at BC Place\, Vancouver.
+LOCATION:BC Place\, Vancouver
 END:VEVENT
 BEGIN:VEVENT
-UID:ro16-4@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260706034500
+UID:group-H-65@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260627T054500
 DURATION:PT2H
-SUMMARY:Winner R32 M7 vs Winner R32 M8
-DESCRIPTION:Round of 16 match: Winner R32 M7 vs Winner R32 M8 at MetLife Stadium, New York/New Jersey, USA.
-LOCATION:MetLife Stadium, New York/New Jersey, USA
+SUMMARY:Cape Verde vs Saudi Arabia
+DESCRIPTION:Group H match: Cape Verde vs Saudi Arabia at NRG Stadium\, Houston.
+LOCATION:NRG Stadium\, Houston
 END:VEVENT
 BEGIN:VEVENT
-UID:ro16-5@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260706184500
+UID:group-H-66@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260627T054500
 DURATION:PT2H
-SUMMARY:Winner R32 M9 vs Winner R32 M10
-DESCRIPTION:Round of 16 match: Winner R32 M9 vs Winner R32 M10 at Gillette Stadium, Boston, USA.
-LOCATION:Gillette Stadium, Boston, USA
+SUMMARY:Uruguay vs Spain
+DESCRIPTION:Group H match: Uruguay vs Spain at Estadio Akron\, Guadalajara.
+LOCATION:Estadio Akron\, Guadalajara
 END:VEVENT
 BEGIN:VEVENT
-UID:ro16-6@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260706214500
+UID:group-L-67@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260628T024500
 DURATION:PT2H
-SUMMARY:Winner R32 M11 vs Winner R32 M12
-DESCRIPTION:Round of 16 match: Winner R32 M11 vs Winner R32 M12 at Lincoln Financial Field, Philadelphia, USA.
-LOCATION:Lincoln Financial Field, Philadelphia, USA
+SUMMARY:Panama vs England
+DESCRIPTION:Group L match: Panama vs England at MetLife Stadium\, New York / New Jersey.
+LOCATION:MetLife Stadium\, New York / New Jersey
 END:VEVENT
 BEGIN:VEVENT
-UID:ro16-7@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260707004500
+UID:group-L-68@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260628T024500
 DURATION:PT2H
-SUMMARY:Winner R32 M13 vs Winner R32 M14
-DESCRIPTION:Round of 16 match: Winner R32 M13 vs Winner R32 M14 at Hard Rock Stadium, Miami, USA.
-LOCATION:Hard Rock Stadium, Miami, USA
+SUMMARY:Croatia vs Ghana
+DESCRIPTION:Group L match: Croatia vs Ghana at Lincoln Financial Field\, Philadelphia.
+LOCATION:Lincoln Financial Field\, Philadelphia
 END:VEVENT
 BEGIN:VEVENT
-UID:ro16-8@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260707034500
+UID:group-J-69@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260628T074500
 DURATION:PT2H
-SUMMARY:Winner R32 M15 vs Winner R32 M16
-DESCRIPTION:Round of 16 match: Winner R32 M15 vs Winner R32 M16 at Mercedes-Benz Stadium, Atlanta, USA.
-LOCATION:Mercedes-Benz Stadium, Atlanta, USA
+SUMMARY:Algeria vs Austria
+DESCRIPTION:Group J match: Algeria vs Austria at Arrowhead Stadium\, Kansas City.
+LOCATION:Arrowhead Stadium\, Kansas City
 END:VEVENT
 BEGIN:VEVENT
-UID:qf-1@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260710184500
+UID:group-J-70@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260628T074500
 DURATION:PT2H
-SUMMARY:Winner R16 M1 vs Winner R16 M2
-DESCRIPTION:Quarterfinal match: Winner R16 M1 vs Winner R16 M2 at AT&T Stadium, Dallas, USA.
-LOCATION:AT&T Stadium, Dallas, USA
+SUMMARY:Jordan vs Argentina
+DESCRIPTION:Group J match: Jordan vs Argentina at AT&T Stadium\, Dallas.
+LOCATION:AT&T Stadium\, Dallas
 END:VEVENT
 BEGIN:VEVENT
-UID:qf-2@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260710214500
+UID:group-K-71@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260628T051500
 DURATION:PT2H
-SUMMARY:Winner R16 M3 vs Winner R16 M4
-DESCRIPTION:Quarterfinal match: Winner R16 M3 vs Winner R16 M4 at NRG Stadium, Houston, USA.
-LOCATION:NRG Stadium, Houston, USA
+SUMMARY:Colombia vs Portugal
+DESCRIPTION:Group K match: Colombia vs Portugal at Hard Rock Stadium\, Miami.
+LOCATION:Hard Rock Stadium\, Miami
 END:VEVENT
 BEGIN:VEVENT
-UID:qf-3@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260712004500
+UID:group-K-72@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260628T051500
 DURATION:PT2H
-SUMMARY:Winner R16 M5 vs Winner R16 M6
-DESCRIPTION:Quarterfinal match: Winner R16 M5 vs Winner R16 M6 at Children's Mercy Park, Kansas City, USA.
-LOCATION:Children's Mercy Park, Kansas City, USA
+SUMMARY:DR Congo vs Uzbekistan
+DESCRIPTION:Group K match: DR Congo vs Uzbekistan at Mercedes-Benz Stadium\, Atlanta.
+LOCATION:Mercedes-Benz Stadium\, Atlanta
 END:VEVENT
 BEGIN:VEVENT
-UID:qf-4@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260712034500
+UID:ro32-73@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260629T004500
 DURATION:PT2H
-SUMMARY:Winner R16 M7 vs Winner R16 M8
-DESCRIPTION:Quarterfinal match: Winner R16 M7 vs Winner R16 M8 at SoFi Stadium, Los Angeles, USA.
-LOCATION:SoFi Stadium, Los Angeles, USA
+SUMMARY:Group A runners-up vs Group B runners-up
+DESCRIPTION:Round of 32: Group A runners-up vs Group B runners-up at SoFi Stadium\, Los Angeles.
+LOCATION:SoFi Stadium\, Los Angeles
 END:VEVENT
 BEGIN:VEVENT
-UID:sf-1@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260714184500
+UID:ro32-74@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260630T021500
 DURATION:PT2H
-SUMMARY:Winner QF 1 vs Winner QF 2
-DESCRIPTION:Semifinal match: Winner QF 1 vs Winner QF 2 at Levi's Stadium, San Francisco, USA.
-LOCATION:Levi's Stadium, San Francisco, USA
+SUMMARY:Group E winners vs Group A/B/C/D/F third place
+DESCRIPTION:Round of 32: Group E winners vs Group A/B/C/D/F third place at Gillette Stadium\, Boston.
+LOCATION:Gillette Stadium\, Boston
 END:VEVENT
 BEGIN:VEVENT
-UID:sf-2@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260715214500
+UID:ro32-75@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260630T064500
 DURATION:PT2H
-SUMMARY:Winner QF 3 vs Winner QF 4
-DESCRIPTION:Semifinal match: Winner QF 3 vs Winner QF 4 at Lumen Field, Seattle, USA.
-LOCATION:Lumen Field, Seattle, USA
+SUMMARY:Group F winners vs Group C runners-up
+DESCRIPTION:Round of 32: Group F winners vs Group C runners-up at Estadio BBVA\, Monterrey.
+LOCATION:Estadio BBVA\, Monterrey
+END:VEVENT
+BEGIN:VEVENT
+UID:ro32-76@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260629T224500
+DURATION:PT2H
+SUMMARY:Group C winners vs Group F runners-up
+DESCRIPTION:Round of 32: Group C winners vs Group F runners-up at NRG Stadium\, Houston.
+LOCATION:NRG Stadium\, Houston
+END:VEVENT
+BEGIN:VEVENT
+UID:ro32-77@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260701T024500
+DURATION:PT2H
+SUMMARY:Group I winners vs Group C/D/F/G/H third place
+DESCRIPTION:Round of 32: Group I winners vs Group C/D/F/G/H third place at MetLife Stadium\, New York / New Jersey.
+LOCATION:MetLife Stadium\, New York / New Jersey
+END:VEVENT
+BEGIN:VEVENT
+UID:ro32-78@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260630T224500
+DURATION:PT2H
+SUMMARY:Group E runners-up vs Group I runners-up
+DESCRIPTION:Round of 32: Group E runners-up vs Group I runners-up at AT&T Stadium\, Dallas.
+LOCATION:AT&T Stadium\, Dallas
+END:VEVENT
+BEGIN:VEVENT
+UID:ro32-79@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260701T064500
+DURATION:PT2H
+SUMMARY:Group A winners vs Group C/E/F/H/I third place
+DESCRIPTION:Round of 32: Group A winners vs Group C/E/F/H/I third place at Estadio Azteca\, Mexico City.
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:ro32-80@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260701T214500
+DURATION:PT2H
+SUMMARY:Group L winners vs Group E/H/I/J/K third place
+DESCRIPTION:Round of 32: Group L winners vs Group E/H/I/J/K third place at Mercedes-Benz Stadium\, Atlanta.
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:ro32-81@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260702T054500
+DURATION:PT2H
+SUMMARY:Group D winners vs Group B/E/F/I/J third place
+DESCRIPTION:Round of 32: Group D winners vs Group B/E/F/I/J third place at Levi's Stadium\, San Francisco Bay Area.
+LOCATION:Levi's Stadium\, San Francisco Bay Area
+END:VEVENT
+BEGIN:VEVENT
+UID:ro32-82@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260702T014500
+DURATION:PT2H
+SUMMARY:Group G winners vs Group A/E/H/I/J third place
+DESCRIPTION:Round of 32: Group G winners vs Group A/E/H/I/J third place at Lumen Field\, Seattle.
+LOCATION:Lumen Field\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:ro32-83@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260703T044500
+DURATION:PT2H
+SUMMARY:Group K runners-up vs Group L runners-up
+DESCRIPTION:Round of 32: Group K runners-up vs Group L runners-up at BMO Field\, Toronto.
+LOCATION:BMO Field\, Toronto
+END:VEVENT
+BEGIN:VEVENT
+UID:ro32-84@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260703T004500
+DURATION:PT2H
+SUMMARY:Group H winners vs Group J runners-up
+DESCRIPTION:Round of 32: Group H winners vs Group J runners-up at SoFi Stadium\, Los Angeles.
+LOCATION:SoFi Stadium\, Los Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:ro32-85@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260703T084500
+DURATION:PT2H
+SUMMARY:Group B winners vs Group E/F/G/I/J third place
+DESCRIPTION:Round of 32: Group B winners vs Group E/F/G/I/J third place at BC Place\, Vancouver.
+LOCATION:BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:ro32-86@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260704T034500
+DURATION:PT2H
+SUMMARY:Group J winners vs Group H runners-up
+DESCRIPTION:Round of 32: Group J winners vs Group H runners-up at Hard Rock Stadium\, Miami.
+LOCATION:Hard Rock Stadium\, Miami
+END:VEVENT
+BEGIN:VEVENT
+UID:ro32-87@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260704T071500
+DURATION:PT2H
+SUMMARY:Group K winners vs Group D/E/I/J/L third place
+DESCRIPTION:Round of 32: Group K winners vs Group D/E/I/J/L third place at Arrowhead Stadium\, Kansas City.
+LOCATION:Arrowhead Stadium\, Kansas City
+END:VEVENT
+BEGIN:VEVENT
+UID:ro32-88@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260703T234500
+DURATION:PT2H
+SUMMARY:Group D runners-up vs Group G runners-up
+DESCRIPTION:Round of 32: Group D runners-up vs Group G runners-up at AT&T Stadium\, Dallas.
+LOCATION:AT&T Stadium\, Dallas
+END:VEVENT
+BEGIN:VEVENT
+UID:ro16-89@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260705T024500
+DURATION:PT2H
+SUMMARY:Winner Match 74 vs Winner Match 77
+DESCRIPTION:Round of 16: Winner Match 74 vs Winner Match 77 at Lincoln Financial Field\, Philadelphia.
+LOCATION:Lincoln Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:ro16-90@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260704T224500
+DURATION:PT2H
+SUMMARY:Winner Match 73 vs Winner Match 75
+DESCRIPTION:Round of 16: Winner Match 73 vs Winner Match 75 at NRG Stadium\, Houston.
+LOCATION:NRG Stadium\, Houston
+END:VEVENT
+BEGIN:VEVENT
+UID:ro16-91@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260706T014500
+DURATION:PT2H
+SUMMARY:Winner Match 76 vs Winner Match 78
+DESCRIPTION:Round of 16: Winner Match 76 vs Winner Match 78 at MetLife Stadium\, New York / New Jersey.
+LOCATION:MetLife Stadium\, New York / New Jersey
+END:VEVENT
+BEGIN:VEVENT
+UID:ro16-92@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260706T054500
+DURATION:PT2H
+SUMMARY:Winner Match 79 vs Winner Match 80
+DESCRIPTION:Round of 16: Winner Match 79 vs Winner Match 80 at Estadio Azteca\, Mexico City.
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:ro16-93@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260707T004500
+DURATION:PT2H
+SUMMARY:Winner Match 83 vs Winner Match 84
+DESCRIPTION:Round of 16: Winner Match 83 vs Winner Match 84 at AT&T Stadium\, Dallas.
+LOCATION:AT&T Stadium\, Dallas
+END:VEVENT
+BEGIN:VEVENT
+UID:ro16-94@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260707T054500
+DURATION:PT2H
+SUMMARY:Winner Match 81 vs Winner Match 82
+DESCRIPTION:Round of 16: Winner Match 81 vs Winner Match 82 at Lumen Field\, Seattle.
+LOCATION:Lumen Field\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:ro16-95@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260707T214500
+DURATION:PT2H
+SUMMARY:Winner Match 86 vs Winner Match 88
+DESCRIPTION:Round of 16: Winner Match 86 vs Winner Match 88 at Mercedes-Benz Stadium\, Atlanta.
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:ro16-96@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260708T014500
+DURATION:PT2H
+SUMMARY:Winner Match 85 vs Winner Match 87
+DESCRIPTION:Round of 16: Winner Match 85 vs Winner Match 87 at BC Place\, Vancouver.
+LOCATION:BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:qf-97@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260710T014500
+DURATION:PT2H
+SUMMARY:Winner Match 89 vs Winner Match 90
+DESCRIPTION:Quarterfinal: Winner Match 89 vs Winner Match 90 at Gillette Stadium\, Boston.
+LOCATION:Gillette Stadium\, Boston
+END:VEVENT
+BEGIN:VEVENT
+UID:qf-98@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260711T004500
+DURATION:PT2H
+SUMMARY:Winner Match 93 vs Winner Match 94
+DESCRIPTION:Quarterfinal: Winner Match 93 vs Winner Match 94 at SoFi Stadium\, Los Angeles.
+LOCATION:SoFi Stadium\, Los Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:qf-99@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260712T024500
+DURATION:PT2H
+SUMMARY:Winner Match 91 vs Winner Match 92
+DESCRIPTION:Quarterfinal: Winner Match 91 vs Winner Match 92 at Hard Rock Stadium\, Miami.
+LOCATION:Hard Rock Stadium\, Miami
+END:VEVENT
+BEGIN:VEVENT
+UID:qf-100@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260712T064500
+DURATION:PT2H
+SUMMARY:Winner Match 95 vs Winner Match 96
+DESCRIPTION:Quarterfinal: Winner Match 95 vs Winner Match 96 at Arrowhead Stadium\, Kansas City.
+LOCATION:Arrowhead Stadium\, Kansas City
+END:VEVENT
+BEGIN:VEVENT
+UID:sf-101@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260715T004500
+DURATION:PT2H
+SUMMARY:Winner Match 97 vs Winner Match 98
+DESCRIPTION:Semifinal: Winner Match 97 vs Winner Match 98 at AT&T Stadium\, Dallas.
+LOCATION:AT&T Stadium\, Dallas
+END:VEVENT
+BEGIN:VEVENT
+UID:sf-102@worldcup2026
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260716T004500
+DURATION:PT2H
+SUMMARY:Winner Match 99 vs Winner Match 100
+DESCRIPTION:Semifinal: Winner Match 99 vs Winner Match 100 at Mercedes-Benz Stadium\, Atlanta.
+LOCATION:Mercedes-Benz Stadium\, Atlanta
 END:VEVENT
 BEGIN:VEVENT
 UID:third-place@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260718214500
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260719T024500
 DURATION:PT2H
-SUMMARY:Loser SF 1 vs Loser SF 2
-DESCRIPTION:Third place match: Loser SF 1 vs Loser SF 2 at Mercedes-Benz Stadium, Atlanta, USA.
-LOCATION:Mercedes-Benz Stadium, Atlanta, USA
+SUMMARY:Loser Match 101 vs Loser Match 102
+DESCRIPTION:Third place match: Loser Match 101 vs Loser Match 102 at Hard Rock Stadium\, Miami.
+LOCATION:Hard Rock Stadium\, Miami
 END:VEVENT
 BEGIN:VEVENT
 UID:final@worldcup2026
-DTSTAMP:20260609T113050Z
-DTSTART;TZID=Asia/Kathmandu:20260719234500
+DTSTAMP:20260610T143143Z
+DTSTART;TZID=Asia/Kathmandu:20260720T004500
 DURATION:PT2H
-SUMMARY:Winner SF 1 vs Winner SF 2
-DESCRIPTION:Final match: Winner SF 1 vs Winner SF 2 at MetLife Stadium, New York/New Jersey, USA.
-LOCATION:MetLife Stadium, New York/New Jersey, USA
+SUMMARY:Winner Match 101 vs Winner Match 102
+DESCRIPTION:Final: Winner Match 101 vs Winner Match 102 at MetLife Stadium\, New York / New Jersey.
+LOCATION:MetLife Stadium\, New York / New Jersey
 END:VEVENT
 END:VCALENDAR
